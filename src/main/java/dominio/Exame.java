@@ -2,18 +2,18 @@ package dominio;
 
 public class Exame {
     private Long idExame;
-    private String nomeExame;
+    private String nome;
+    private String descricao;
 
-    public Exame(Long id, String nome) {
-        this.idExame = id;
-        this.nomeExame = nome;
+    public Exame(String nome, String descricao) {
+        this.nome = nome;
+        this.descricao = descricao;
     }
 
-    public Long getIdExame() {
-        return idExame;
-    }
-
-    public String getNomeExame() {
-        return nomeExame;
+    public Long getIdExame() { return idExame; }
+    public void setIdExame(Long idExame) { this.idExame = idExame; }
+    public String getNome() { return nome; }
+    public String getDescricao() { return descricao; }
+}
     }
 }

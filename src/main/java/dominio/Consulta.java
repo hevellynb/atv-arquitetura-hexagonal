@@ -17,7 +17,7 @@ public class Consulta {
         if (paciente == null || medico == null) {
             throw new IllegalArgumentException("Consulta deve ter médico e paciente.");
         }
-        this.paciente = paciente;
+        this.paciente = paciente
         this.medico = medico;
         this.dataHora = dataHora;
         this.agendada = true;

@@ -2,18 +2,18 @@ package dominio;
 
 public class Medicamento {
     private Long idMedicamento;
-    private String nomeMedicamento;
+    private String nome;
+    private String descricao;
 
-    public Medicamento(Long id, String nome) {
-        this.idMedicamento = id;
-        this.nomeMedicamento = nome;
+    public Medicamento(String nome, String descricao) {
+        this.nome = nome;
+        this.descricao = descricao;
     }
 
-    public String getNomeMedicamento() {
-        return nomeMedicamento;
-    }
-
-    public Long getIdMedicamento() {
-        return idMedicamento;
+    public Long getIdMedicamento() { return idMedicamento; }
+    public void setIdMedicamento(Long idMedicamento) { this.idMedicamento = idMedicamento; }
+    public String getNome() { return nome; }
+    public String getDescricao() { return descricao; }
+}
     }
 }

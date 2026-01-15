@@ -6,19 +6,20 @@ import java.util.List;
 
 public class Paciente {
     private Long idPaciente;
-    private String nomeCrianca;
-    private String nomeResponsavel;
-    private LocalDate dataNascimento;
-    private String sexo;
+    private String nome;
+    private String dataNascimento;
+    private String cpf;
+    private boolean pacienteNovo;
 
     private Endereco endereco;
     private List<Telefone> telefones;
     private PlanoSaude planoSaude;
 
-    public Paciente(String nomeCrianca, String nomeResponsavel, LocalDate dataNascimento) {
-        this.nomeCrianca = nomeCrianca;
-        this.nomeResponsavel = nomeResponsavel;
+    public Paciente(String nome, String dataNascimento, String cpf, boolean pacienteNovo) {
+        this.nome = nome;
         this.dataNascimento = dataNascimento;
+        this.cpf = cpf;
+        this.pacienteNovo = pacienteNovo;
         this.telefones = new ArrayList<>();
     }
 
@@ -34,26 +35,12 @@ public class Paciente {
         this.telefones.add(telefone);
     }
 
-    public Long getIdPaciente() {
-        return idPaciente;
-    }
-
-    public String getNomeCrianca() {
-        return nomeCrianca;
-    }
-
-    public LocalDate getDataNascimento() {
-        return dataNascimento;
-    }
-
-    public String getNomeResponsavel() {
-        return nomeResponsavel;
-    }
-
-    public String getSexo() {
-        return sexo;
-    }
-
+    public Long getIdPaciente() { return idPaciente; }
+    public void setIdPaciente(Long idPaciente) { this.idPaciente = idPaciente; }
+    public String getNome() { return nome; }
+    public String getDataNascimento() { return dataNascimento; }
+    public String getCpf() { return cpf; }
+    public boolean isPacienteNovo() { return pacienteNovo; }
     public Endereco getEndereco() {
         return endereco;
     }
