@@ -1,8 +1,8 @@
 package aplicacao;
 
 import dominio.Consulta;
-import portas.ConsultaRepository;
-import portas.ListarConsultasDoDiaUseCase;
+import portas.entrada.ListarConsultasDoDiaUseCase;
+import portas.saida.ConsultaRepository;
 import java.util.List;
 
 public class ListarConsultasService implements ListarConsultasDoDiaUseCase {

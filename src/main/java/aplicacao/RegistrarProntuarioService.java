@@ -1,8 +1,8 @@
 package aplicacao;
 
 import dominio.Prontuario;
-import portas.ProntuarioRepository;
-import portas.RegistrarProntuarioUseCase;
+import portas.entrada.RegistrarProntuarioUseCase;
+import portas.saida.ProntuarioRepository;
 
 public class RegistrarProntuarioService implements RegistrarProntuarioUseCase {
     private ProntuarioRepository prontuarioRepository;

@@ -1,0 +1,36 @@
+# Maven
+target/
+*.jar
+*.war
+*.ear
+*.zip
+pom.xml.tag
+pom.xml.releaseBackup
+release.properties
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+*.iml
+*.classpath
+*.project
+.settings/
+
+# Gradle
+.gradle/
+build/
+
+# Compilação
+*.class
+bin/
+
+# Logs
+*.log
+logs/
+
+# Dependências
+.m2/
